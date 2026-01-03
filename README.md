@@ -1,30 +1,10 @@
-<!-- AI-THEMED PURPLE BANNER WITH NAME -->
-<div align="center" style="
-    background: linear-gradient(135deg, #6a0dad, #8a2be2, #4b0082);
-    background-size: 400% 400%;
-    animation: gradientBG 10s ease infinite;
-    border-radius: 15px;
-    width: 100%;
-    height: 300px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
-">
-  <h1 style="font-size: 60px; margin: 0;">Amna Khawaja</h1>
-  <h3 style="font-size: 25px; margin: 0;">Computer Science Student | AI & ML Learner</h3>
+<!-- AI-THEMED BANNER IMAGE -->
+<div align="center">
+  <img src="https://i.ibb.co/3RvqF0H/A-digital-illustration-banner-features-Amna-Khawaj.png" width="100%" />
 </div>
 
-<!-- Gradient Animation CSS -->
-<style>
-@keyframes gradientBG {
-  0%{background-position:0% 50%}
-  50%{background-position:100% 50%}
-  100%{background-position:0% 50%}
-}
-</style>
+<h1 align="center">Amna Khawaja</h1>
+<h3 align="center">Computer Science Student | AI & ML Learner</h3>
 
 ---
 
