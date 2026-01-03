@@ -1,11 +1,32 @@
-<!-- AI-THEMED TOP BANNER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=Amna%20Khawaja&fontSize=80&fontAlignY=50&animation=twinkling" />
+<!-- AI-THEMED PURPLE BANNER WITH NAME -->
+<div align="center" style="
+    background: linear-gradient(135deg, #6a0dad, #8a2be2, #4b0082);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    border-radius: 15px;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+">
+  <h1 style="font-size: 60px; margin: 0;">Amna Khawaja</h1>
+  <h3 style="font-size: 25px; margin: 0;">Computer Science Student | AI & ML Learner</h3>
 </div>
 
-<h1 align="center">Amna Khawaja</h1>
-<h3 align="center">Computer Science Student | AI & ML Learner</h3>
+<!-- Gradient Animation CSS -->
+<style>
+@keyframes gradientBG {
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+</style>
 
+---
 
 <!-- SHORT INTRO -->
 <p align="center">
@@ -14,7 +35,7 @@
 
 ---
 
-<!-- AI / TECH IMAGE -->
+<!-- AI GIF / ANIMATION -->
 <img align="right" width="330" src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" />
 
 ---
@@ -50,7 +71,7 @@
 
 ---
 
-### 📊 GitHub Activity
+### 📊 GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=amna-khawaja&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=amna-khawaja&theme=tokyonight&hide_border=true" width="48%" />
@@ -58,10 +79,10 @@
 
 ---
 
-### ✨ Fun / Learning Badges
+### ✨ Learning & Fun Badges
 <p align="center">
   <img src="https://img.shields.io/badge/Learning-AI-blue?style=for-the-badge&logo=artificial-intelligence" />
-  <img src="https://img.shields.io/badge/Learning-ML-green?style=for-the-badge&logo=machine-learning" />
+  <img src="https://img.shields.io/badge/Learning-ML-purple?style=for-the-badge&logo=machine-learning" />
   <img src="https://img.shields.io/badge/Experimenting-Code-orange?style=for-the-badge&logo=programming" />
 </p>
 
@@ -82,6 +103,5 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=amna-khawaja&style=for-the-badge&color=blue" />
 </div>
-
 
 
