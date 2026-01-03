@@ -1,12 +1,11 @@
-<!-- TOP BANNER / NAME -->
+<!-- AI-THEMED TOP BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Amna%20Khawaja&fontSize=65&fontAlignY=40&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=Amna%20Khawaja&fontSize=80&fontAlignY=50&animation=twinkling" />
 </div>
 
 <h1 align="center">Amna Khawaja</h1>
 <h3 align="center">Computer Science Student | AI & ML Learner</h3>
 
----
 
 <!-- SHORT INTRO -->
 <p align="center">
